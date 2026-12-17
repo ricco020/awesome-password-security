@@ -47,6 +47,7 @@ Password security is one of the highest-leverage parts of personal and organizat
 - [Have I Been Pwned — Pwned Passwords](https://haveibeenpwned.com/Passwords) — check a password against billions of breached hashes via k-anonymity.
 - [zxcvbn demo](https://lowe.github.io/tryzxcvbn/) — interactive guess-estimation in the browser.
 - [PwdFortress — Password Strength Checker](https://www.pwdfortress.com/en/tools/password-strength-checker) — browser-based strength estimator (runs client-side; pairs entropy estimation with breach-exposure checks).
+- [Check My Password](https://check-my-password.com) — real-time password strength analysis with crack-time estimates, blocked-common-password detection, and 100% client-side processing — your password never leaves the browser.
 
 ## Contributing
 
